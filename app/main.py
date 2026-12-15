@@ -1,12 +1,16 @@
 from fastapi import FastAPI, HTTPException
 from app.schemas import ChatCompletionRequest
+from app.routers.model_router import select_model
+from app.providers.mock_provider import generate_response
+
 from uuid import uuid4
 from datetime import datetime, timezone
+
 
 app = FastAPI(
     title="LLM Model Router & Cost Gateway",
     description="An intelligent gateway for routing LLM requests.",
-    version="0.1.0"
+    version="0.2.0"
 )
 
 
@@ -46,29 +50,39 @@ def chat_completions(request: ChatCompletionRequest):
 
     prompt = user_messages[-1]
 
-    answer = (
-        f"This is a mock LLM response. "
-        f"You asked: {prompt}"
+    # 1. Select the appropriate model.
+    routing = select_model(prompt)
+
+    # 2. Generate a response using the selected model.
+    result = generate_response(
+        model=routing["selected_model"],
+        prompt=prompt
     )
 
+    # 3. Return an OpenAI-style response.
     return {
         "id": f"chatcmpl-{uuid4().hex}",
         "object": "chat.completion",
         "created": int(datetime.now(timezone.utc).timestamp()),
-        "model": "mock-small-v1",
+        "model": result["model"],
         "choices": [
             {
                 "index": 0,
                 "message": {
                     "role": "assistant",
-                    "content": answer
+                    "content": result["response"]
                 },
                 "finish_reason": "stop"
             }
         ],
         "usage": {
-            "prompt_tokens": len(prompt.split()),
-            "completion_tokens": len(answer.split()),
-            "total_tokens": len(prompt.split()) + len(answer.split())
+            "prompt_tokens": result["prompt_tokens"],
+            "completion_tokens": result["completion_tokens"],
+            "total_tokens": result["total_tokens"]
+        },
+        "routing": {
+            "complexity": routing["complexity"],
+            "selected_model": routing["selected_model"],
+            "latency_ms": result["latency_ms"]
         }
     }
