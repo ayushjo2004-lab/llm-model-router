@@ -1,7 +1,8 @@
+
 from fastapi import FastAPI, HTTPException
 from app.schemas import ChatCompletionRequest
 from app.routers.model_router import select_model
-from app.providers.mock_provider import generate_response
+from app.routers.fallback import generate_with_fallback
 
 from uuid import uuid4
 from datetime import datetime, timezone
@@ -10,7 +11,7 @@ from datetime import datetime, timezone
 app = FastAPI(
     title="LLM Model Router & Cost Gateway",
     description="An intelligent gateway for routing LLM requests.",
-    version="0.2.0"
+    version="0.3.0"
 )
 
 
@@ -50,16 +51,17 @@ def chat_completions(request: ChatCompletionRequest):
 
     prompt = user_messages[-1]
 
-    # 1. Select the appropriate model.
+    # 1. Classify prompt and select initial model.
     routing = select_model(prompt)
 
-    # 2. Generate a response using the selected model.
-    result = generate_response(
-        model=routing["selected_model"],
-        prompt=prompt
+    # 2. Generate response with automatic fallback.
+    result = generate_with_fallback(
+        prompt=prompt,
+        initial_model=routing["selected_model"]
     )
 
-    # 3. Return an OpenAI-style response.
+    answer = result["response"]
+
     return {
         "id": f"chatcmpl-{uuid4().hex}",
         "object": "chat.completion",
@@ -70,7 +72,7 @@ def chat_completions(request: ChatCompletionRequest):
                 "index": 0,
                 "message": {
                     "role": "assistant",
-                    "content": result["response"]
+                    "content": answer
                 },
                 "finish_reason": "stop"
             }
@@ -82,7 +84,11 @@ def chat_completions(request: ChatCompletionRequest):
         },
         "routing": {
             "complexity": routing["complexity"],
-            "selected_model": routing["selected_model"],
+            "initial_model": routing["selected_model"],
+            "final_model": result["model"],
+            "fallback_used": result["fallback_used"],
             "latency_ms": result["latency_ms"]
-        }
+        },
+        "quality": result["quality"],
+        "attempts": result["attempts"]
     }
