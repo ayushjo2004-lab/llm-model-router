@@ -1,6 +1,7 @@
 
 import json
 import os
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -281,6 +282,28 @@ if not API_BASE_URL:
 
 API_BASE_URL = API_BASE_URL.rstrip("/")
 
+
+def request_backend(method, endpoint, **kwargs):
+    """Retry briefly when a free Render service is waking from idle."""
+    for attempt in range(2):
+        try:
+            response = requests.request(
+                method,
+                f"{API_BASE_URL}{endpoint}",
+                timeout=90,
+                **kwargs
+            )
+        except requests.RequestException:
+            if attempt == 1:
+                raise
+        else:
+            if response.status_code not in {502, 503, 504} or attempt == 1:
+                return response
+
+        time.sleep(3)
+
+    return response
+
 if "access_token" not in st.session_state:
     st.session_state.access_token = None
 
@@ -324,14 +347,18 @@ if not st.session_state.access_token:
 
             if submitted:
                 try:
-                    response = requests.post(
-                        f"{API_BASE_URL}/auth/login",
-                        json={
-                            "username": username,
-                            "password": password
-                        },
-                        timeout=15
-                    )
+                    with st.spinner(
+                        "Connecting to the demo API. It may take a moment "
+                        "to wake after inactivity..."
+                    ):
+                        response = request_backend(
+                            "POST",
+                            "/auth/login",
+                            json={
+                                "username": username,
+                                "password": password
+                            }
+                        )
 
                     if response.status_code == 200:
                         st.session_state.access_token = response.json()[
@@ -363,17 +390,17 @@ def load_dashboard_data(token):
         "Authorization": f"Bearer {token}"
     }
 
-    analytics_response = requests.get(
-        f"{API_BASE_URL}/analytics/summary",
+    analytics_response = request_backend(
+        "GET",
+        "/analytics/summary",
         headers=headers,
-        timeout=20
     )
     analytics_response.raise_for_status()
 
-    requests_response = requests.get(
-        f"{API_BASE_URL}/analytics/requests",
+    requests_response = request_backend(
+        "GET",
+        "/analytics/requests",
         headers=headers,
-        timeout=20
     )
     requests_response.raise_for_status()
 
