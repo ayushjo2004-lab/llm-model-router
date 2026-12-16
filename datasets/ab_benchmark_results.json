@@ -1,0 +1,5434 @@
+{
+    "total_dataset_prompts": 200,
+    "models_tested": [
+        "mock-small-v1",
+        "mock-medium-v1",
+        "mock-large-v1"
+    ],
+    "evaluation_type": "heuristic_mock_simulation",
+    "comparison": {
+        "mock-small-v1": {
+            "total_prompts": 200,
+            "average_quality": 96.2,
+            "pass_rate_percentage": 100.0,
+            "estimated_total_cost": 0.00219225,
+            "average_latency_ms": 0.0
+        },
+        "mock-medium-v1": {
+            "total_prompts": 200,
+            "average_quality": 100.0,
+            "pass_rate_percentage": 100.0,
+            "estimated_total_cost": 0.0089075,
+            "average_latency_ms": 0.0
+        },
+        "mock-large-v1": {
+            "total_prompts": 200,
+            "average_quality": 100.0,
+            "pass_rate_percentage": 100.0,
+            "estimated_total_cost": 0.0267225,
+            "average_latency_ms": 0.0
+        }
+    },
+    "detailed_results": [
+        {
+            "prompt_id": 1,
+            "prompt": "What is Python? Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 1,
+            "prompt": "What is Python? Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 1,
+            "prompt": "What is Python? Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 2,
+            "prompt": "Define machine learning. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 2,
+            "prompt": "Define machine learning. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 2,
+            "prompt": "Define machine learning. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 3,
+            "prompt": "What is an API? Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 3,
+            "prompt": "What is an API? Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 3,
+            "prompt": "What is an API? Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 4,
+            "prompt": "Explain what SQL stands for. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 4,
+            "prompt": "Explain what SQL stands for. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 4,
+            "prompt": "Explain what SQL stands for. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 5,
+            "prompt": "What is a database? Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 5,
+            "prompt": "What is a database? Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 5,
+            "prompt": "What is a database? Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 6,
+            "prompt": "Define artificial intelligence. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 6,
+            "prompt": "Define artificial intelligence. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 6,
+            "prompt": "Define artificial intelligence. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 7,
+            "prompt": "What is an LLM? Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 7,
+            "prompt": "What is an LLM? Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 7,
+            "prompt": "What is an LLM? Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 8,
+            "prompt": "What is cloud computing? Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 8,
+            "prompt": "What is cloud computing? Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 8,
+            "prompt": "What is cloud computing? Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 9,
+            "prompt": "Explain what an algorithm is. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 9,
+            "prompt": "Explain what an algorithm is. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 9,
+            "prompt": "Explain what an algorithm is. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 10,
+            "prompt": "What is a Python function? Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 10,
+            "prompt": "What is a Python function? Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 10,
+            "prompt": "What is a Python function? Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 11,
+            "prompt": "What is Python? Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 11,
+            "prompt": "What is Python? Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 11,
+            "prompt": "What is Python? Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 12,
+            "prompt": "Define machine learning. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 12,
+            "prompt": "Define machine learning. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 12,
+            "prompt": "Define machine learning. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 13,
+            "prompt": "What is an API? Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 13,
+            "prompt": "What is an API? Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 13,
+            "prompt": "What is an API? Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 14,
+            "prompt": "Explain what SQL stands for. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 14,
+            "prompt": "Explain what SQL stands for. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 14,
+            "prompt": "Explain what SQL stands for. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 15,
+            "prompt": "What is a database? Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 15,
+            "prompt": "What is a database? Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 15,
+            "prompt": "What is a database? Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 16,
+            "prompt": "Define artificial intelligence. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 16,
+            "prompt": "Define artificial intelligence. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 16,
+            "prompt": "Define artificial intelligence. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 17,
+            "prompt": "What is an LLM? Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 17,
+            "prompt": "What is an LLM? Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 17,
+            "prompt": "What is an LLM? Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 18,
+            "prompt": "What is cloud computing? Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 18,
+            "prompt": "What is cloud computing? Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 18,
+            "prompt": "What is cloud computing? Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 19,
+            "prompt": "Explain what an algorithm is. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 19,
+            "prompt": "Explain what an algorithm is. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 19,
+            "prompt": "Explain what an algorithm is. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 20,
+            "prompt": "What is a Python function? Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 20,
+            "prompt": "What is a Python function? Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 20,
+            "prompt": "What is a Python function? Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 21,
+            "prompt": "What is Python? Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 21,
+            "prompt": "What is Python? Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 21,
+            "prompt": "What is Python? Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 22,
+            "prompt": "Define machine learning. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 22,
+            "prompt": "Define machine learning. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 22,
+            "prompt": "Define machine learning. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 23,
+            "prompt": "What is an API? Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 23,
+            "prompt": "What is an API? Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 23,
+            "prompt": "What is an API? Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 24,
+            "prompt": "Explain what SQL stands for. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 24,
+            "prompt": "Explain what SQL stands for. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 24,
+            "prompt": "Explain what SQL stands for. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 25,
+            "prompt": "What is a database? Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 25,
+            "prompt": "What is a database? Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 25,
+            "prompt": "What is a database? Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 26,
+            "prompt": "Define artificial intelligence. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 26,
+            "prompt": "Define artificial intelligence. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 26,
+            "prompt": "Define artificial intelligence. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 27,
+            "prompt": "What is an LLM? Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 27,
+            "prompt": "What is an LLM? Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 27,
+            "prompt": "What is an LLM? Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 28,
+            "prompt": "What is cloud computing? Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 28,
+            "prompt": "What is cloud computing? Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 28,
+            "prompt": "What is cloud computing? Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 29,
+            "prompt": "Explain what an algorithm is. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 29,
+            "prompt": "Explain what an algorithm is. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 29,
+            "prompt": "Explain what an algorithm is. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 30,
+            "prompt": "What is a Python function? Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 30,
+            "prompt": "What is a Python function? Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 30,
+            "prompt": "What is a Python function? Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 31,
+            "prompt": "What is Python? Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 31,
+            "prompt": "What is Python? Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 31,
+            "prompt": "What is Python? Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 32,
+            "prompt": "Define machine learning. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 32,
+            "prompt": "Define machine learning. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 32,
+            "prompt": "Define machine learning. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 33,
+            "prompt": "What is an API? Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 33,
+            "prompt": "What is an API? Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 33,
+            "prompt": "What is an API? Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 34,
+            "prompt": "Explain what SQL stands for. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 34,
+            "prompt": "Explain what SQL stands for. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 34,
+            "prompt": "Explain what SQL stands for. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 35,
+            "prompt": "What is a database? Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 35,
+            "prompt": "What is a database? Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 35,
+            "prompt": "What is a database? Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 36,
+            "prompt": "Define artificial intelligence. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 36,
+            "prompt": "Define artificial intelligence. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 36,
+            "prompt": "Define artificial intelligence. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 37,
+            "prompt": "What is an LLM? Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 37,
+            "prompt": "What is an LLM? Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 37,
+            "prompt": "What is an LLM? Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 38,
+            "prompt": "What is cloud computing? Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 38,
+            "prompt": "What is cloud computing? Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 38,
+            "prompt": "What is cloud computing? Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 39,
+            "prompt": "Explain what an algorithm is. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 39,
+            "prompt": "Explain what an algorithm is. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 39,
+            "prompt": "Explain what an algorithm is. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 40,
+            "prompt": "What is a Python function? Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 40,
+            "prompt": "What is a Python function? Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 40,
+            "prompt": "What is a Python function? Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 41,
+            "prompt": "What is Python? Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 7.5e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 41,
+            "prompt": "What is Python? Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 41,
+            "prompt": "What is Python? Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 9.9e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 42,
+            "prompt": "Define machine learning. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 7.5e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 42,
+            "prompt": "Define machine learning. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 42,
+            "prompt": "Define machine learning. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 9.9e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 43,
+            "prompt": "What is an API? Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 43,
+            "prompt": "What is an API? Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 43,
+            "prompt": "What is an API? Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 44,
+            "prompt": "Explain what SQL stands for. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 44,
+            "prompt": "Explain what SQL stands for. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 44,
+            "prompt": "Explain what SQL stands for. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 45,
+            "prompt": "What is a database? Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 45,
+            "prompt": "What is a database? Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 45,
+            "prompt": "What is a database? Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 46,
+            "prompt": "Define artificial intelligence. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 7.5e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 46,
+            "prompt": "Define artificial intelligence. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 46,
+            "prompt": "Define artificial intelligence. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 9.9e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 47,
+            "prompt": "What is an LLM? Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 47,
+            "prompt": "What is an LLM? Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 47,
+            "prompt": "What is an LLM? Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 48,
+            "prompt": "What is cloud computing? Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 48,
+            "prompt": "What is cloud computing? Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 48,
+            "prompt": "What is cloud computing? Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 49,
+            "prompt": "Explain what an algorithm is. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 49,
+            "prompt": "Explain what an algorithm is. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 49,
+            "prompt": "Explain what an algorithm is. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 50,
+            "prompt": "What is a Python function? Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 50,
+            "prompt": "What is a Python function? Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 50,
+            "prompt": "What is a Python function? Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 51,
+            "prompt": "What is Python? Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 7.5e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 51,
+            "prompt": "What is Python? Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 51,
+            "prompt": "What is Python? Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 9.9e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 52,
+            "prompt": "Define machine learning. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 7.5e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 52,
+            "prompt": "Define machine learning. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 52,
+            "prompt": "Define machine learning. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 9.9e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 53,
+            "prompt": "What is an API? Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 53,
+            "prompt": "What is an API? Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 53,
+            "prompt": "What is an API? Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 54,
+            "prompt": "Explain what SQL stands for. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 54,
+            "prompt": "Explain what SQL stands for. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 54,
+            "prompt": "Explain what SQL stands for. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 55,
+            "prompt": "What is a database? Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 55,
+            "prompt": "What is a database? Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 55,
+            "prompt": "What is a database? Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 56,
+            "prompt": "Define artificial intelligence. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 7.5e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 56,
+            "prompt": "Define artificial intelligence. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 56,
+            "prompt": "Define artificial intelligence. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 9.9e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 57,
+            "prompt": "What is an LLM? Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 57,
+            "prompt": "What is an LLM? Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 57,
+            "prompt": "What is an LLM? Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 58,
+            "prompt": "What is cloud computing? Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 8.25e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 58,
+            "prompt": "What is cloud computing? Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 58,
+            "prompt": "What is cloud computing? Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001065,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 59,
+            "prompt": "Explain what an algorithm is. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 59,
+            "prompt": "Explain what an algorithm is. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 59,
+            "prompt": "Explain what an algorithm is. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 60,
+            "prompt": "What is a Python function? Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 60,
+            "prompt": "What is a Python function? Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 60,
+            "prompt": "What is a Python function? Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 61,
+            "prompt": "What is Python? Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 61,
+            "prompt": "What is Python? Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 61,
+            "prompt": "What is Python? Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 62,
+            "prompt": "Define machine learning. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 62,
+            "prompt": "Define machine learning. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 62,
+            "prompt": "Define machine learning. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 63,
+            "prompt": "What is an API? Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 63,
+            "prompt": "What is an API? Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 63,
+            "prompt": "What is an API? Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 64,
+            "prompt": "Explain what SQL stands for. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 64,
+            "prompt": "Explain what SQL stands for. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 64,
+            "prompt": "Explain what SQL stands for. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 65,
+            "prompt": "What is a database? Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 65,
+            "prompt": "What is a database? Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 65,
+            "prompt": "What is a database? Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 66,
+            "prompt": "Define artificial intelligence. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 66,
+            "prompt": "Define artificial intelligence. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 66,
+            "prompt": "Define artificial intelligence. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 67,
+            "prompt": "What is an LLM? Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 67,
+            "prompt": "What is an LLM? Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 67,
+            "prompt": "What is an LLM? Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 68,
+            "prompt": "Explain the difference between SQL and NoSQL. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 68,
+            "prompt": "Explain the difference between SQL and NoSQL. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 68,
+            "prompt": "Explain the difference between SQL and NoSQL. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 69,
+            "prompt": "Write Python code to reverse a string. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 69,
+            "prompt": "Write Python code to reverse a string. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 69,
+            "prompt": "Write Python code to reverse a string. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 70,
+            "prompt": "Explain how REST APIs work with an example. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 70,
+            "prompt": "Explain how REST APIs work with an example. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 70,
+            "prompt": "Explain how REST APIs work with an example. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 71,
+            "prompt": "Compare lists and tuples in Python. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 71,
+            "prompt": "Compare lists and tuples in Python. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 71,
+            "prompt": "Compare lists and tuples in Python. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 72,
+            "prompt": "Explain how a neural network learns. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 72,
+            "prompt": "Explain how a neural network learns. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 72,
+            "prompt": "Explain how a neural network learns. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 73,
+            "prompt": "Describe the steps involved in data cleaning. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 73,
+            "prompt": "Describe the steps involved in data cleaning. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 73,
+            "prompt": "Describe the steps involved in data cleaning. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 74,
+            "prompt": "Explain how FastAPI handles HTTP requests. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 74,
+            "prompt": "Explain how FastAPI handles HTTP requests. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 74,
+            "prompt": "Explain how FastAPI handles HTTP requests. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 75,
+            "prompt": "Compare supervised and unsupervised learning. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 75,
+            "prompt": "Compare supervised and unsupervised learning. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 75,
+            "prompt": "Compare supervised and unsupervised learning. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 76,
+            "prompt": "Show how to read a CSV file using pandas. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 76,
+            "prompt": "Show how to read a CSV file using pandas. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 76,
+            "prompt": "Show how to read a CSV file using pandas. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 77,
+            "prompt": "Explain how embeddings work in RAG systems. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 77,
+            "prompt": "Explain how embeddings work in RAG systems. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 77,
+            "prompt": "Explain how embeddings work in RAG systems. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 78,
+            "prompt": "Explain the difference between SQL and NoSQL. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 78,
+            "prompt": "Explain the difference between SQL and NoSQL. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 78,
+            "prompt": "Explain the difference between SQL and NoSQL. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 79,
+            "prompt": "Write Python code to reverse a string. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 79,
+            "prompt": "Write Python code to reverse a string. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 79,
+            "prompt": "Write Python code to reverse a string. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 80,
+            "prompt": "Explain how REST APIs work with an example. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 80,
+            "prompt": "Explain how REST APIs work with an example. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 80,
+            "prompt": "Explain how REST APIs work with an example. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 81,
+            "prompt": "Compare lists and tuples in Python. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 81,
+            "prompt": "Compare lists and tuples in Python. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 81,
+            "prompt": "Compare lists and tuples in Python. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 82,
+            "prompt": "Explain how a neural network learns. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 82,
+            "prompt": "Explain how a neural network learns. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 82,
+            "prompt": "Explain how a neural network learns. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 83,
+            "prompt": "Describe the steps involved in data cleaning. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 83,
+            "prompt": "Describe the steps involved in data cleaning. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 83,
+            "prompt": "Describe the steps involved in data cleaning. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 84,
+            "prompt": "Explain how FastAPI handles HTTP requests. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 84,
+            "prompt": "Explain how FastAPI handles HTTP requests. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 84,
+            "prompt": "Explain how FastAPI handles HTTP requests. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 85,
+            "prompt": "Compare supervised and unsupervised learning. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 85,
+            "prompt": "Compare supervised and unsupervised learning. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 85,
+            "prompt": "Compare supervised and unsupervised learning. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 86,
+            "prompt": "Show how to read a CSV file using pandas. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 86,
+            "prompt": "Show how to read a CSV file using pandas. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 86,
+            "prompt": "Show how to read a CSV file using pandas. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 87,
+            "prompt": "Explain how embeddings work in RAG systems. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 87,
+            "prompt": "Explain how embeddings work in RAG systems. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 87,
+            "prompt": "Explain how embeddings work in RAG systems. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 88,
+            "prompt": "Explain the difference between SQL and NoSQL. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 88,
+            "prompt": "Explain the difference between SQL and NoSQL. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 88,
+            "prompt": "Explain the difference between SQL and NoSQL. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 89,
+            "prompt": "Write Python code to reverse a string. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 89,
+            "prompt": "Write Python code to reverse a string. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 89,
+            "prompt": "Write Python code to reverse a string. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 90,
+            "prompt": "Explain how REST APIs work with an example. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 90,
+            "prompt": "Explain how REST APIs work with an example. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 90,
+            "prompt": "Explain how REST APIs work with an example. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 91,
+            "prompt": "Compare lists and tuples in Python. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 91,
+            "prompt": "Compare lists and tuples in Python. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 91,
+            "prompt": "Compare lists and tuples in Python. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 92,
+            "prompt": "Explain how a neural network learns. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 92,
+            "prompt": "Explain how a neural network learns. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 92,
+            "prompt": "Explain how a neural network learns. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 93,
+            "prompt": "Describe the steps involved in data cleaning. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 93,
+            "prompt": "Describe the steps involved in data cleaning. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 93,
+            "prompt": "Describe the steps involved in data cleaning. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 94,
+            "prompt": "Explain how FastAPI handles HTTP requests. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 94,
+            "prompt": "Explain how FastAPI handles HTTP requests. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 94,
+            "prompt": "Explain how FastAPI handles HTTP requests. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 95,
+            "prompt": "Compare supervised and unsupervised learning. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 95,
+            "prompt": "Compare supervised and unsupervised learning. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 95,
+            "prompt": "Compare supervised and unsupervised learning. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 96,
+            "prompt": "Show how to read a CSV file using pandas. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 96,
+            "prompt": "Show how to read a CSV file using pandas. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 96,
+            "prompt": "Show how to read a CSV file using pandas. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 97,
+            "prompt": "Explain how embeddings work in RAG systems. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 97,
+            "prompt": "Explain how embeddings work in RAG systems. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 97,
+            "prompt": "Explain how embeddings work in RAG systems. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 98,
+            "prompt": "Explain the difference between SQL and NoSQL. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 98,
+            "prompt": "Explain the difference between SQL and NoSQL. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 98,
+            "prompt": "Explain the difference between SQL and NoSQL. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 99,
+            "prompt": "Write Python code to reverse a string. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 99,
+            "prompt": "Write Python code to reverse a string. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 99,
+            "prompt": "Write Python code to reverse a string. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 100,
+            "prompt": "Explain how REST APIs work with an example. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 100,
+            "prompt": "Explain how REST APIs work with an example. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 100,
+            "prompt": "Explain how REST APIs work with an example. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 101,
+            "prompt": "Compare lists and tuples in Python. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 101,
+            "prompt": "Compare lists and tuples in Python. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 101,
+            "prompt": "Compare lists and tuples in Python. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 102,
+            "prompt": "Explain how a neural network learns. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 102,
+            "prompt": "Explain how a neural network learns. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 102,
+            "prompt": "Explain how a neural network learns. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 103,
+            "prompt": "Describe the steps involved in data cleaning. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 103,
+            "prompt": "Describe the steps involved in data cleaning. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 103,
+            "prompt": "Describe the steps involved in data cleaning. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 104,
+            "prompt": "Explain how FastAPI handles HTTP requests. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 104,
+            "prompt": "Explain how FastAPI handles HTTP requests. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 104,
+            "prompt": "Explain how FastAPI handles HTTP requests. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 105,
+            "prompt": "Compare supervised and unsupervised learning. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 105,
+            "prompt": "Compare supervised and unsupervised learning. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 105,
+            "prompt": "Compare supervised and unsupervised learning. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 106,
+            "prompt": "Show how to read a CSV file using pandas. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 106,
+            "prompt": "Show how to read a CSV file using pandas. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 106,
+            "prompt": "Show how to read a CSV file using pandas. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 107,
+            "prompt": "Explain how embeddings work in RAG systems. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 107,
+            "prompt": "Explain how embeddings work in RAG systems. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 107,
+            "prompt": "Explain how embeddings work in RAG systems. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 108,
+            "prompt": "Explain the difference between SQL and NoSQL. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 108,
+            "prompt": "Explain the difference between SQL and NoSQL. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 108,
+            "prompt": "Explain the difference between SQL and NoSQL. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 109,
+            "prompt": "Write Python code to reverse a string. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 109,
+            "prompt": "Write Python code to reverse a string. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 109,
+            "prompt": "Write Python code to reverse a string. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 110,
+            "prompt": "Explain how REST APIs work with an example. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 110,
+            "prompt": "Explain how REST APIs work with an example. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 110,
+            "prompt": "Explain how REST APIs work with an example. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 111,
+            "prompt": "Compare lists and tuples in Python. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 111,
+            "prompt": "Compare lists and tuples in Python. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 111,
+            "prompt": "Compare lists and tuples in Python. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 112,
+            "prompt": "Explain how a neural network learns. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 112,
+            "prompt": "Explain how a neural network learns. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 112,
+            "prompt": "Explain how a neural network learns. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 113,
+            "prompt": "Describe the steps involved in data cleaning. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 113,
+            "prompt": "Describe the steps involved in data cleaning. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 113,
+            "prompt": "Describe the steps involved in data cleaning. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 114,
+            "prompt": "Explain how FastAPI handles HTTP requests. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 114,
+            "prompt": "Explain how FastAPI handles HTTP requests. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 114,
+            "prompt": "Explain how FastAPI handles HTTP requests. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 115,
+            "prompt": "Compare supervised and unsupervised learning. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 115,
+            "prompt": "Compare supervised and unsupervised learning. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 115,
+            "prompt": "Compare supervised and unsupervised learning. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 116,
+            "prompt": "Show how to read a CSV file using pandas. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 116,
+            "prompt": "Show how to read a CSV file using pandas. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 116,
+            "prompt": "Show how to read a CSV file using pandas. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 117,
+            "prompt": "Explain how embeddings work in RAG systems. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 117,
+            "prompt": "Explain how embeddings work in RAG systems. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 117,
+            "prompt": "Explain how embeddings work in RAG systems. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 118,
+            "prompt": "Explain the difference between SQL and NoSQL. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 118,
+            "prompt": "Explain the difference between SQL and NoSQL. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 118,
+            "prompt": "Explain the difference between SQL and NoSQL. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 119,
+            "prompt": "Write Python code to reverse a string. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 119,
+            "prompt": "Write Python code to reverse a string. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 119,
+            "prompt": "Write Python code to reverse a string. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 120,
+            "prompt": "Explain how REST APIs work with an example. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 120,
+            "prompt": "Explain how REST APIs work with an example. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 120,
+            "prompt": "Explain how REST APIs work with an example. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 121,
+            "prompt": "Compare lists and tuples in Python. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 121,
+            "prompt": "Compare lists and tuples in Python. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 121,
+            "prompt": "Compare lists and tuples in Python. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 122,
+            "prompt": "Explain how a neural network learns. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 122,
+            "prompt": "Explain how a neural network learns. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 122,
+            "prompt": "Explain how a neural network learns. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 123,
+            "prompt": "Describe the steps involved in data cleaning. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 123,
+            "prompt": "Describe the steps involved in data cleaning. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 123,
+            "prompt": "Describe the steps involved in data cleaning. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 124,
+            "prompt": "Explain how FastAPI handles HTTP requests. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 124,
+            "prompt": "Explain how FastAPI handles HTTP requests. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 124,
+            "prompt": "Explain how FastAPI handles HTTP requests. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 125,
+            "prompt": "Compare supervised and unsupervised learning. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 125,
+            "prompt": "Compare supervised and unsupervised learning. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 125,
+            "prompt": "Compare supervised and unsupervised learning. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 126,
+            "prompt": "Show how to read a CSV file using pandas. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 126,
+            "prompt": "Show how to read a CSV file using pandas. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 126,
+            "prompt": "Show how to read a CSV file using pandas. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 127,
+            "prompt": "Explain how embeddings work in RAG systems. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 127,
+            "prompt": "Explain how embeddings work in RAG systems. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 127,
+            "prompt": "Explain how embeddings work in RAG systems. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 128,
+            "prompt": "Explain the difference between SQL and NoSQL. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 128,
+            "prompt": "Explain the difference between SQL and NoSQL. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 128,
+            "prompt": "Explain the difference between SQL and NoSQL. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 129,
+            "prompt": "Write Python code to reverse a string. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 129,
+            "prompt": "Write Python code to reverse a string. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 129,
+            "prompt": "Write Python code to reverse a string. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 130,
+            "prompt": "Explain how REST APIs work with an example. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 130,
+            "prompt": "Explain how REST APIs work with an example. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 130,
+            "prompt": "Explain how REST APIs work with an example. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 131,
+            "prompt": "Compare lists and tuples in Python. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 131,
+            "prompt": "Compare lists and tuples in Python. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 131,
+            "prompt": "Compare lists and tuples in Python. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 132,
+            "prompt": "Explain how a neural network learns. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 132,
+            "prompt": "Explain how a neural network learns. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 132,
+            "prompt": "Explain how a neural network learns. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 133,
+            "prompt": "Describe the steps involved in data cleaning. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 133,
+            "prompt": "Describe the steps involved in data cleaning. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 133,
+            "prompt": "Describe the steps involved in data cleaning. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 134,
+            "prompt": "Explain how FastAPI handles HTTP requests. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 134,
+            "prompt": "Explain how FastAPI handles HTTP requests. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 134,
+            "prompt": "Explain how FastAPI handles HTTP requests. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 135,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 135,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 135,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 136,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 136,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 136,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 137,
+            "prompt": "Debug a race condition in a concurrent Python application. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 137,
+            "prompt": "Debug a race condition in a concurrent Python application. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 137,
+            "prompt": "Debug a race condition in a concurrent Python application. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 138,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 138,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 138,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.01
+        },
+        {
+            "prompt_id": 139,
+            "prompt": "Design a fault-tolerant microservices architecture. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 139,
+            "prompt": "Design a fault-tolerant microservices architecture. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 139,
+            "prompt": "Design a fault-tolerant microservices architecture. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 140,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 140,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 140,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 141,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 141,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 141,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 142,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 142,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 142,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 143,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 143,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 143,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 144,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Give a clear answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 144,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Give a clear answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 144,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Give a clear answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 145,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 145,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.01
+        },
+        {
+            "prompt_id": 145,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 146,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 146,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 146,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 147,
+            "prompt": "Debug a race condition in a concurrent Python application. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 147,
+            "prompt": "Debug a race condition in a concurrent Python application. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 147,
+            "prompt": "Debug a race condition in a concurrent Python application. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 148,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 148,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 148,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 149,
+            "prompt": "Design a fault-tolerant microservices architecture. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 149,
+            "prompt": "Design a fault-tolerant microservices architecture. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 149,
+            "prompt": "Design a fault-tolerant microservices architecture. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 150,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 150,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 150,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 151,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 151,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 151,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 152,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 152,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 152,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 153,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 153,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 153,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 154,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include a practical example.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 154,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include a practical example.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 154,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include a practical example.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 155,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 155,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 155,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 156,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 156,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 156,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 157,
+            "prompt": "Debug a race condition in a concurrent Python application. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 157,
+            "prompt": "Debug a race condition in a concurrent Python application. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 157,
+            "prompt": "Debug a race condition in a concurrent Python application. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 158,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 158,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 158,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 159,
+            "prompt": "Design a fault-tolerant microservices architecture. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 159,
+            "prompt": "Design a fault-tolerant microservices architecture. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 159,
+            "prompt": "Design a fault-tolerant microservices architecture. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000129,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 160,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 160,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 160,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 161,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 161,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 161,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 162,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.5e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 162,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 162,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000174,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 163,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 163,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 163,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 164,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Explain it step by step.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 164,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Explain it step by step.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 164,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Explain it step by step.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 165,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 165,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 165,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 166,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 166,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 166,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 167,
+            "prompt": "Debug a race condition in a concurrent Python application. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 167,
+            "prompt": "Debug a race condition in a concurrent Python application. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 167,
+            "prompt": "Debug a race condition in a concurrent Python application. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 168,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 168,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 168,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 169,
+            "prompt": "Design a fault-tolerant microservices architecture. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9.75e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 169,
+            "prompt": "Design a fault-tolerant microservices architecture. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 169,
+            "prompt": "Design a fault-tolerant microservices architecture. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001215,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 170,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 170,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 170,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 171,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 171,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 171,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 172,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 172,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 172,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 173,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 173,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 173,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 174,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Keep the response structured.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 174,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Keep the response structured.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 174,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Keep the response structured.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 175,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 175,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 175,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 176,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 176,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 176,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 177,
+            "prompt": "Debug a race condition in a concurrent Python application. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 177,
+            "prompt": "Debug a race condition in a concurrent Python application. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 177,
+            "prompt": "Debug a race condition in a concurrent Python application. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 178,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 178,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 178,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 179,
+            "prompt": "Design a fault-tolerant microservices architecture. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 179,
+            "prompt": "Design a fault-tolerant microservices architecture. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 179,
+            "prompt": "Design a fault-tolerant microservices architecture. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 180,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 180,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 180,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 181,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 181,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 181,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 182,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 182,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 182,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 183,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 183,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 183,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 184,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include important considerations.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.01
+        },
+        {
+            "prompt_id": 184,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include important considerations.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 184,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include important considerations.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 185,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 185,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 185,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 186,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 186,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 186,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 187,
+            "prompt": "Debug a race condition in a concurrent Python application. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 187,
+            "prompt": "Debug a race condition in a concurrent Python application. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 187,
+            "prompt": "Debug a race condition in a concurrent Python application. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 188,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 188,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 188,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 189,
+            "prompt": "Design a fault-tolerant microservices architecture. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 90,
+            "passed": true,
+            "estimated_cost": 9e-06,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 189,
+            "prompt": "Design a fault-tolerant microservices architecture. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 3.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 189,
+            "prompt": "Design a fault-tolerant microservices architecture. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000114,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 190,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 190,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 190,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.01
+        },
+        {
+            "prompt_id": 191,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 191,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 191,
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 192,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.35e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 192,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.3e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 192,
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000159,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 193,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.275e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 193,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.05e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 193,
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001515,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 194,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Use simple language.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.2e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 194,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Use simple language.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 194,
+            "prompt": "Develop a deployment architecture for a scalable AI application. Use simple language.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000144,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 195,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 195,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 195,
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 196,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.5e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 196,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 196,
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000174,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 197,
+            "prompt": "Debug a race condition in a concurrent Python application. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 197,
+            "prompt": "Debug a race condition in a concurrent Python application. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 197,
+            "prompt": "Debug a race condition in a concurrent Python application. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 198,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.425e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 198,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 198,
+            "prompt": "Compare database sharding and replication for a high-traffic system. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001665,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 199,
+            "prompt": "Design a fault-tolerant microservices architecture. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.125e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 199,
+            "prompt": "Design a fault-tolerant microservices architecture. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 4.55e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 199,
+            "prompt": "Design a fault-tolerant microservices architecture. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.0001365,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 200,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Provide a concise but complete answer.",
+            "model": "mock-small-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 1.5e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 200,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Provide a concise but complete answer.",
+            "model": "mock-medium-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 5.8e-05,
+            "latency_ms": 0.0
+        },
+        {
+            "prompt_id": 200,
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Provide a concise but complete answer.",
+            "model": "mock-large-v1",
+            "quality_score": 100,
+            "passed": true,
+            "estimated_cost": 0.000174,
+            "latency_ms": 0.0
+        }
+    ]
+}
