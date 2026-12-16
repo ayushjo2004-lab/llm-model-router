@@ -1,6 +1,7 @@
 
 import os
 import time
+from typing import Optional
 
 from dotenv import load_dotenv
 from openai import OpenAI
@@ -24,19 +25,22 @@ client = OpenAI(
 def generate_real_response(
     model: str,
     prompt: str,
-    max_tokens: int = 500
+    max_tokens: int = 2000,
+    messages: Optional[list] = None
 ) -> dict:
 
     start_time = time.perf_counter()
 
+    request_messages = messages or [
+        {
+            "role": "user",
+            "content": prompt
+        }
+    ]
+
     response = client.chat.completions.create(
         model=model,
-        messages=[
-            {
-                "role": "user",
-                "content": prompt
-            }
-        ],
+        messages=request_messages,
         temperature=0.3,
         max_tokens=max_tokens
     )
