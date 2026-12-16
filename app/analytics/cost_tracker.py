@@ -22,9 +22,12 @@ def calculate_cost(
     model: str,
     prompt_tokens: int,
     completion_tokens: int
-) -> float:
+):
+    pricing = MODEL_PRICING.get(model)
 
-    pricing = MODEL_PRICING[model]
+    # Real models have no verified pricing configured.
+    if pricing is None:
+        return None
 
     input_cost = (
         prompt_tokens * pricing["input"] / 1_000_000

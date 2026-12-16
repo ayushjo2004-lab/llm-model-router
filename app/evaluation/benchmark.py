@@ -4,7 +4,6 @@ from pathlib import Path
 from collections import Counter
 
 from app.classifiers.complexity import classify_complexity
-from app.routers.model_router import select_model
 from app.providers.mock_provider import generate_response
 from app.evaluation.quality_checker import evaluate_response
 from app.analytics.cost_tracker import calculate_cost
@@ -15,6 +14,12 @@ DATASET_PATH = (
     / "datasets"
     / "test_prompts.json"
 )
+
+MOCK_MODELS = {
+    "simple": "mock-small-v1",
+    "medium": "mock-medium-v1",
+    "complex": "mock-large-v1"
+}
 
 
 def run_benchmark():
@@ -39,8 +44,9 @@ def run_benchmark():
         if predicted == expected:
             correct += 1
 
-        routing = select_model(prompt)
-        selected_model = routing["selected_model"]
+        # Benchmark uses mock models independently
+        # from the real-provider API router.
+        selected_model = MOCK_MODELS[predicted]
 
         response = generate_response(
             model=selected_model,
@@ -64,7 +70,9 @@ def run_benchmark():
             response["completion_tokens"]
         )
 
-        quality_scores.append(quality["quality_score"])
+        quality_scores.append(
+            quality["quality_score"]
+        )
 
         results.append({
             "prompt": prompt,
@@ -76,7 +84,10 @@ def run_benchmark():
 
     total = len(dataset)
 
-    accuracy = (correct / total) * 100 if total else 0
+    accuracy = (
+        correct / total * 100
+        if total else 0
+    )
 
     savings = (
         (large_model_cost - intelligent_cost)
@@ -84,7 +95,6 @@ def run_benchmark():
         if large_model_cost else 0
     )
 
-    # Classification error analysis
     confusion = Counter(
         (item["expected"], item["predicted"])
         for item in results
@@ -94,26 +104,39 @@ def run_benchmark():
         "total_prompts": total,
         "correct_predictions": correct,
         "classification_accuracy": round(accuracy, 2),
+
         "average_quality": round(
             sum(quality_scores) / len(quality_scores), 2
         ) if quality_scores else 0,
-        "intelligent_routing_cost": round(intelligent_cost, 10),
-        "large_model_only_cost": round(large_model_cost, 10),
-        "estimated_savings_percentage": round(savings, 2),
+
+        "intelligent_routing_cost": round(
+            intelligent_cost, 10
+        ),
+
+        "large_model_only_cost": round(
+            large_model_cost, 10
+        ),
+
+        "estimated_savings_percentage": round(
+            savings, 2
+        ),
+
         "classification_breakdown": {
             f"{expected}_to_{predicted}": count
             for (expected, predicted), count in confusion.items()
         },
+
         "results": results
     }
 
-    output_path = DATASET_PATH.with_name("benchmark_results.json")
+    output_path = DATASET_PATH.with_name(
+        "benchmark_results.json"
+    )
 
     with open(output_path, "w", encoding="utf-8") as file:
         json.dump(report, file, indent=4)
 
-    # Print results
-    print("\n===== BENCHMARK RESULTS =====")
+    print("\n===== MOCK ROUTING BENCHMARK =====")
     print("Total prompts:", total)
     print("Correct predictions:", correct)
     print("Classification accuracy:", round(accuracy, 2), "%")
@@ -122,7 +145,7 @@ def run_benchmark():
     print("Large model only cost:", round(large_model_cost, 10))
     print("Estimated savings:", round(savings, 2), "%")
 
-    print("\n===== CLASSIFICATION ERRORS =====")
+    print("\n===== CLASSIFICATION BREAKDOWN =====")
 
     for (expected, predicted), count in sorted(confusion.items()):
         print(
@@ -132,18 +155,6 @@ def run_benchmark():
         )
 
     print("\nResults saved to:", output_path)
-
-    print("\n===== MISCLASSIFIED PROMPTS =====")
-
-    errors = [
-        item for item in results
-        if item["expected"] != item["predicted"]
-    ]
-
-    for item in errors[:15]:
-        print("\nPrompt:", item["prompt"])
-        print("Expected:", item["expected"])
-        print("Predicted:", item["predicted"])
 
     return report
 

@@ -2,7 +2,7 @@
     "total_prompts": 200,
     "correct_predictions": 200,
     "classification_accuracy": 100.0,
-    "average_quality": 100.0,
+    "average_quality": 97.0,
     "intelligent_routing_cost": 0.013627,
     "large_model_only_cost": 0.0251145,
     "estimated_savings_percentage": 45.74,
@@ -17,161 +17,161 @@
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define machine learning. Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an API? Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what SQL stands for. Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a database? Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define artificial intelligence. Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an LLM? Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is cloud computing? Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what an algorithm is. Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a Python function? Give a clear answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is Python? Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define machine learning. Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an API? Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what SQL stands for. Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a database? Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define artificial intelligence. Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an LLM? Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is cloud computing? Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what an algorithm is. Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a Python function? Include a practical example.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is Python? Explain it step by step.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define machine learning. Explain it step by step.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an API? Explain it step by step.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what SQL stands for. Explain it step by step.",
@@ -185,28 +185,28 @@
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define artificial intelligence. Explain it step by step.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an LLM? Explain it step by step.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is cloud computing? Explain it step by step.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what an algorithm is. Explain it step by step.",
@@ -227,224 +227,224 @@
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define machine learning. Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an API? Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what SQL stands for. Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a database? Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define artificial intelligence. Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an LLM? Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is cloud computing? Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what an algorithm is. Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a Python function? Keep the response structured.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is Python? Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define machine learning. Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an API? Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what SQL stands for. Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a database? Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define artificial intelligence. Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an LLM? Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is cloud computing? Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what an algorithm is. Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a Python function? Include important considerations.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is Python? Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define machine learning. Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an API? Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what SQL stands for. Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a database? Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define artificial intelligence. Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an LLM? Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is cloud computing? Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Explain what an algorithm is. Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is a Python function? Use simple language.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is Python? Provide a concise but complete answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "Define machine learning. Provide a concise but complete answer.",
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an API? Provide a concise but complete answer.",
@@ -472,7 +472,7 @@
             "expected": "simple",
             "predicted": "simple",
             "selected_model": "mock-small-v1",
-            "quality_score": 100
+            "quality_score": 90
         },
         {
             "prompt": "What is an LLM? Provide a concise but complete answer.",
