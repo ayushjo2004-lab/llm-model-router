@@ -1,5 +1,7 @@
 
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import RedirectResponse
+
 from app.schemas import ChatCompletionRequest
 from app.routers.model_router import select_model
 from app.routers.fallback import generate_with_fallback
@@ -17,6 +19,10 @@ from app.analytics.cost_tracker import calculate_cost
 from app.analytics.metrics import get_analytics
 
 
+# =========================================================
+# FASTAPI APPLICATION
+# =========================================================
+
 app = FastAPI(
     title="LLM Model Router & Cost Gateway",
     description="An intelligent gateway for routing real LLM requests.",
@@ -24,23 +30,36 @@ app = FastAPI(
 )
 
 
+# =========================================================
+# ROOT REDIRECT TO SWAGGER
+# =========================================================
+
+@app.get("/", include_in_schema=False)
+def home():
+    return RedirectResponse(url="/docs")
+
+
+# =========================================================
+# DATABASE INITIALIZATION
+# =========================================================
+
 @app.on_event("startup")
 def startup_event():
     initialize_database()
 
 
-@app.get("/")
-def home():
-    return {
-        "message": "LLM Model Router is running!",
-        "status": "healthy"
-    }
-
+# =========================================================
+# HEALTH CHECK
+# =========================================================
 
 @app.get("/health")
 def health_check():
     return {"status": "ok"}
 
+
+# =========================================================
+# OPENAI-COMPATIBLE CHAT COMPLETIONS
+# =========================================================
 
 @app.post("/v1/chat/completions")
 def chat_completions(request: ChatCompletionRequest):
@@ -65,7 +84,7 @@ def chat_completions(request: ChatCompletionRequest):
 
     prompt = user_messages[-1]
 
-    # 1. Classify prompt and select the initial real model.
+    # 1. Classify prompt and select initial model.
     routing = select_model(prompt)
 
     # 2. Generate response with automatic fallback.
@@ -74,6 +93,7 @@ def chat_completions(request: ChatCompletionRequest):
             prompt=prompt,
             initial_model=routing["selected_model"]
         )
+
     except Exception as error:
         raise HTTPException(
             status_code=502,
@@ -83,7 +103,7 @@ def chat_completions(request: ChatCompletionRequest):
     # 3. Generate unique request ID.
     request_id = f"chatcmpl-{uuid4().hex}"
 
-    # 4. Calculate cost only when verified pricing exists.
+    # 4. Calculate cost when pricing is available.
     estimated_cost = calculate_cost(
         model=result["model"],
         prompt_tokens=result["prompt_tokens"],
@@ -144,6 +164,10 @@ def chat_completions(request: ChatCompletionRequest):
     }
 
 
+# =========================================================
+# REQUEST HISTORY
+# =========================================================
+
 @app.get("/analytics/requests")
 def request_history():
     requests = get_all_requests()
@@ -154,6 +178,11 @@ def request_history():
     }
 
 
+# =========================================================
+# ANALYTICS SUMMARY
+# =========================================================
+
 @app.get("/analytics/summary")
 def analytics_summary():
     return get_analytics()
+
