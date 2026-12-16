@@ -1,12 +1,11 @@
 
 import json
+import os
 from pathlib import Path
 
 import pandas as pd
+import requests
 import streamlit as st
-
-from app.analytics.metrics import get_analytics
-from app.database.database import get_all_requests
 
 
 # =========================================================
@@ -266,21 +265,123 @@ hr {
 </style>
 """, unsafe_allow_html=True)
 
+# =========================================================
+# DEMO LOGIN
+# =========================================================
+
+API_BASE_URL = os.getenv("API_BASE_URL")
+
+if not API_BASE_URL:
+    API_BASE_HOST = os.getenv("API_BASE_HOST")
+    API_BASE_URL = (
+        f"https://{API_BASE_HOST}"
+        if API_BASE_HOST
+        else "http://127.0.0.1:8000"
+    )
+
+API_BASE_URL = API_BASE_URL.rstrip("/")
+
+if "access_token" not in st.session_state:
+    st.session_state.access_token = None
+
+if not st.session_state.access_token:
+
+    st.markdown("""
+        <div style="max-width:550px;margin:65px auto 20px;
+                    text-align:center;">
+            <div style="color:#C94F3D;font-weight:800;
+                        letter-spacing:3px;font-size:13px;">
+                ⚡ INTELLIGENCE PLATFORM
+            </div>
+            <h1 style="color:#45372D;font-size:34px;">
+                LLM Gateway
+            </h1>
+            <p style="color:#897969;">
+                Sign in to explore intelligent model routing
+                and cost analytics.
+            </p>
+        </div>
+    """, unsafe_allow_html=True)
+
+    _, login_col, _ = st.columns([1, 1.5, 1])
+
+    with login_col:
+        with st.form("demo_login"):
+            st.subheader("Welcome back")
+            username = st.text_input(
+                "Username",
+                placeholder="Enter demo username"
+            )
+            password = st.text_input(
+                "Password",
+                type="password",
+                placeholder="Enter demo password"
+            )
+            submitted = st.form_submit_button(
+                "Sign in",
+                use_container_width=True
+            )
+
+            if submitted:
+                try:
+                    response = requests.post(
+                        f"{API_BASE_URL}/auth/login",
+                        json={
+                            "username": username,
+                            "password": password
+                        },
+                        timeout=15
+                    )
+
+                    if response.status_code == 200:
+                        st.session_state.access_token = response.json()[
+                            "access_token"
+                        ]
+                        st.rerun()
+                    elif response.status_code == 401:
+                        st.error("Incorrect username or password.")
+                    else:
+                        st.error(
+                            f"Login failed ({response.status_code}): "
+                            f"{response.text}"
+                        )
+                except requests.RequestException as error:
+                    st.error(f"Cannot connect to backend: {error}")
+
+    st.stop()
+
+
 
 # =========================================================
 # DATA LOADING
 # =========================================================
 
 @st.cache_data(ttl=10)
-def load_dashboard_data():
+def load_dashboard_data(token):
 
-    analytics = get_analytics()
-    requests = get_all_requests()
+    headers = {
+        "Authorization": f"Bearer {token}"
+    }
 
-    df = pd.DataFrame(requests)
+    analytics_response = requests.get(
+        f"{API_BASE_URL}/analytics/summary",
+        headers=headers,
+        timeout=20
+    )
+    analytics_response.raise_for_status()
+
+    requests_response = requests.get(
+        f"{API_BASE_URL}/analytics/requests",
+        headers=headers,
+        timeout=20
+    )
+    requests_response.raise_for_status()
+
+    analytics = analytics_response.json()
+    request_data = requests_response.json()
+    df = pd.DataFrame(request_data.get("requests", []))
 
     if not df.empty:
-
         numeric_columns = [
             "latency_ms",
             "quality_score",
@@ -297,15 +398,14 @@ def load_dashboard_data():
                     errors="coerce"
                 )
 
-        # Preserve missing costs as NaN.
-        # Never convert unknown real API costs to zero.
-        df["provider_type"] = df["final_model"].apply(
-            lambda model: (
-                "Mock"
-                if str(model).startswith("mock-")
-                else "Real"
+        if "final_model" in df.columns:
+            df["provider_type"] = df["final_model"].apply(
+                lambda model: (
+                    "Mock"
+                    if str(model).startswith("mock-")
+                    else "Real"
+                )
             )
-        )
 
     return analytics, df
 
@@ -327,7 +427,25 @@ def load_ab_results():
         return None
 
 
-analytics, df = load_dashboard_data()
+try:
+    analytics, df = load_dashboard_data(
+        st.session_state.access_token
+    )
+except requests.HTTPError as error:
+    if error.response is not None and error.response.status_code == 401:
+        st.session_state.access_token = None
+        st.cache_data.clear()
+        st.warning("Your session expired. Please sign in again.")
+        st.rerun()
+    st.error(f"Dashboard API request failed: {error}")
+    st.stop()
+except requests.RequestException as error:
+    st.error(
+        f"Cannot connect to the backend at {API_BASE_URL}. "
+        f"Check that the API is running. Details: {error}"
+    )
+    st.stop()
+
 
 
 # =========================================================
@@ -423,7 +541,7 @@ with st.sidebar:
             <div style="color:#527A5B; font-weight:800;
                         margin-top:7px;">● Dashboard active</div>
             <div style="font-size:11px; color:#897969;
-                        margin-top:5px;">Local analytics database</div>
+                        margin-top:5px;">Connected API · Authenticated</div>
         </div>
         """,
         unsafe_allow_html=True
@@ -433,6 +551,11 @@ with st.sidebar:
         "↻ Refresh dashboard",
         use_container_width=True
     ):
+        st.cache_data.clear()
+        st.rerun()
+
+    if st.button("Logout", use_container_width=True):
+        st.session_state.access_token = None
         st.cache_data.clear()
         st.rerun()
 

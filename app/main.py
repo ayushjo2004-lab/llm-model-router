@@ -1,13 +1,21 @@
 
-from fastapi import FastAPI, HTTPException
+import os
+import json
+import time
+import hmac
+import hashlib
+import base64
+
+from uuid import uuid4
+from datetime import datetime, timezone
+
+from fastapi import FastAPI, HTTPException, Header, Depends
 from fastapi.responses import RedirectResponse
+from pydantic import BaseModel
 
 from app.schemas import ChatCompletionRequest
 from app.routers.model_router import select_model
 from app.routers.fallback import generate_with_fallback
-
-from uuid import uuid4
-from datetime import datetime, timezone
 
 from app.database.database import (
     initialize_database,
@@ -17,21 +25,146 @@ from app.database.database import (
 
 from app.analytics.cost_tracker import calculate_cost
 from app.analytics.metrics import get_analytics
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 # =========================================================
-# FASTAPI APPLICATION
+# CONFIGURATION
+# =========================================================
+
+DEMO_USERNAME = os.getenv("DEMO_USERNAME")
+DEMO_PASSWORD = os.getenv("DEMO_PASSWORD")
+AUTH_SECRET = os.getenv("AUTH_SECRET")
+
+TOKEN_EXPIRY_SECONDS = 3600
+
+
+# =========================================================
+# APPLICATION
 # =========================================================
 
 app = FastAPI(
     title="LLM Model Router & Cost Gateway",
-    description="An intelligent gateway for routing real LLM requests.",
-    version="0.5.0"
+    description="An intelligent LLM routing and cost management gateway.",
+    version="0.6.0"
 )
 
 
 # =========================================================
-# ROOT REDIRECT TO SWAGGER
+# AUTHENTICATION HELPERS
+# =========================================================
+
+def create_token(username: str) -> str:
+
+    payload = {
+        "username": username,
+        "expires": int(time.time()) + TOKEN_EXPIRY_SECONDS
+    }
+
+    payload_bytes = json.dumps(payload).encode("utf-8")
+
+    encoded_payload = base64.urlsafe_b64encode(
+        payload_bytes
+    ).decode("utf-8").rstrip("=")
+
+    signature = hmac.new(
+        AUTH_SECRET.encode("utf-8"),
+        encoded_payload.encode("utf-8"),
+        hashlib.sha256
+    ).hexdigest()
+
+    return f"{encoded_payload}.{signature}"
+
+
+def verify_token(token: str) -> str:
+
+    if not AUTH_SECRET:
+        raise HTTPException(
+            status_code=503,
+            detail="Authentication is not configured."
+        )
+
+    try:
+        encoded_payload, supplied_signature = token.split(".")
+
+        expected_signature = hmac.new(
+            AUTH_SECRET.encode("utf-8"),
+            encoded_payload.encode("utf-8"),
+            hashlib.sha256
+        ).hexdigest()
+
+        if not hmac.compare_digest(
+            supplied_signature,
+            expected_signature
+        ):
+            raise ValueError("Invalid signature")
+
+        padded_payload = encoded_payload + "=" * (
+            -len(encoded_payload) % 4
+        )
+
+        payload = json.loads(
+            base64.urlsafe_b64decode(padded_payload)
+        )
+
+        if payload["expires"] < int(time.time()):
+            raise ValueError("Token expired")
+
+        return payload["username"]
+
+    except Exception:
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid or expired access token."
+        )
+
+
+def require_auth(
+    authorization: str = Header(None)
+):
+
+    if not authorization or not authorization.startswith("Bearer "):
+        raise HTTPException(
+            status_code=401,
+            detail="Authentication required."
+        )
+
+    token = authorization.split(" ", 1)[1]
+
+    return verify_token(token)
+
+
+# =========================================================
+# LOGIN REQUEST
+# =========================================================
+
+class LoginRequest(BaseModel):
+    username: str
+    password: str
+
+
+@app.post("/auth/login")
+def login(request: LoginRequest):
+
+    if not AUTH_SECRET:
+        raise HTTPException(
+            status_code=503,
+            detail="Authentication is not configured on the server."
+        )
+
+    token = create_token(request.username)
+
+    return {
+        "access_token": token,
+        "token_type": "bearer",
+        "expires_in": TOKEN_EXPIRY_SECONDS
+    }
+
+
+# =========================================================
+# ROOT REDIRECT
 # =========================================================
 
 @app.get("/", include_in_schema=False)
@@ -49,7 +182,7 @@ def startup_event():
 
 
 # =========================================================
-# HEALTH CHECK
+# HEALTH CHECK - PUBLIC
 # =========================================================
 
 @app.get("/health")
@@ -58,11 +191,14 @@ def health_check():
 
 
 # =========================================================
-# OPENAI-COMPATIBLE CHAT COMPLETIONS
+# OPENAI-COMPATIBLE CHAT COMPLETIONS - PROTECTED
 # =========================================================
 
 @app.post("/v1/chat/completions")
-def chat_completions(request: ChatCompletionRequest):
+def chat_completions(
+    request: ChatCompletionRequest,
+    username: str = Depends(require_auth)
+):
 
     if not request.messages:
         raise HTTPException(
@@ -84,10 +220,8 @@ def chat_completions(request: ChatCompletionRequest):
 
     prompt = user_messages[-1]
 
-    # 1. Classify prompt and select initial model.
     routing = select_model(prompt)
 
-    # 2. Generate response with automatic fallback.
     try:
         result = generate_with_fallback(
             prompt=prompt,
@@ -100,17 +234,14 @@ def chat_completions(request: ChatCompletionRequest):
             detail=f"All model attempts failed: {str(error)}"
         )
 
-    # 3. Generate unique request ID.
     request_id = f"chatcmpl-{uuid4().hex}"
 
-    # 4. Calculate cost when pricing is available.
     estimated_cost = calculate_cost(
         model=result["model"],
         prompt_tokens=result["prompt_tokens"],
         completion_tokens=result["completion_tokens"]
     )
 
-    # 5. Save request details in SQLite.
     save_request({
         "request_id": request_id,
         "prompt": prompt,
@@ -126,7 +257,6 @@ def chat_completions(request: ChatCompletionRequest):
         "quality_score": result["quality"]["quality_score"]
     })
 
-    # 6. Return OpenAI-style response.
     return {
         "id": request_id,
         "object": "chat.completion",
@@ -165,11 +295,14 @@ def chat_completions(request: ChatCompletionRequest):
 
 
 # =========================================================
-# REQUEST HISTORY
+# REQUEST HISTORY - PROTECTED
 # =========================================================
 
 @app.get("/analytics/requests")
-def request_history():
+def request_history(
+    username: str = Depends(require_auth)
+):
+
     requests = get_all_requests()
 
     return {
@@ -179,10 +312,13 @@ def request_history():
 
 
 # =========================================================
-# ANALYTICS SUMMARY
+# ANALYTICS SUMMARY - PROTECTED
 # =========================================================
 
 @app.get("/analytics/summary")
-def analytics_summary():
+def analytics_summary(
+    username: str = Depends(require_auth)
+):
+
     return get_analytics()
 
