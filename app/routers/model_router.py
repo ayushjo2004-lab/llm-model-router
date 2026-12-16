@@ -1,9 +1,10 @@
+
 from app.classifiers.complexity import classify_complexity
 
 MODELS = {
-    "simple": "mock-small-v1",
-    "medium": "mock-medium-v1",
-    "complex": "mock-large-v1"
+    "simple": "gpt-oss-20b",
+    "medium": "gemini-3.5-flash-lite",
+    "complex": "gpt-oss-120b"
 }
 
 
