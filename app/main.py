@@ -14,7 +14,7 @@ from app.database.database import (
 )
 
 from app.analytics.cost_tracker import calculate_cost
-
+from app.analytics.metrics import get_analytics
 
 app = FastAPI(
     title="LLM Model Router & Cost Gateway",
@@ -147,3 +147,6 @@ def request_history():
         "total_requests": len(requests),
         "requests": requests
     }
+@app.get("/analytics/summary")
+def analytics_summary():
+    return get_analytics()

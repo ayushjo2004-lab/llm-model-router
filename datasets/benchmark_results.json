@@ -1,0 +1,1418 @@
+{
+    "total_prompts": 200,
+    "correct_predictions": 174,
+    "classification_accuracy": 87.0,
+    "average_quality": 100.0,
+    "intelligent_routing_cost": 0.01058725,
+    "large_model_only_cost": 0.0244905,
+    "estimated_savings_percentage": 56.77,
+    "classification_breakdown": {
+        "simple_to_simple": 67,
+        "medium_to_medium": 60,
+        "medium_to_simple": 7,
+        "complex_to_complex": 47,
+        "complex_to_simple": 19
+    },
+    "results": [
+        {
+            "prompt": "What is Python? Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define machine learning. Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an API? Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what SQL stands for. Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a database? Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define artificial intelligence. Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an LLM? Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is cloud computing? Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what an algorithm is. Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a Python function? Give a clear answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is Python? Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define machine learning. Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an API? Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what SQL stands for. Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a database? Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define artificial intelligence. Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an LLM? Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is cloud computing? Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what an algorithm is. Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a Python function? Include a practical example.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is Python? Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define machine learning. Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an API? Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what SQL stands for. Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a database? Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define artificial intelligence. Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an LLM? Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is cloud computing? Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what an algorithm is. Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a Python function? Explain it step by step.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is Python? Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define machine learning. Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an API? Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what SQL stands for. Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a database? Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define artificial intelligence. Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an LLM? Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is cloud computing? Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what an algorithm is. Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a Python function? Keep the response structured.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is Python? Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define machine learning. Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an API? Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what SQL stands for. Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a database? Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define artificial intelligence. Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an LLM? Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is cloud computing? Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what an algorithm is. Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a Python function? Include important considerations.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is Python? Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define machine learning. Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an API? Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what SQL stands for. Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a database? Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define artificial intelligence. Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an LLM? Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is cloud computing? Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what an algorithm is. Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a Python function? Use simple language.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is Python? Provide a concise but complete answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define machine learning. Provide a concise but complete answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an API? Provide a concise but complete answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain what SQL stands for. Provide a concise but complete answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is a database? Provide a concise but complete answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Define artificial intelligence. Provide a concise but complete answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "What is an LLM? Provide a concise but complete answer.",
+            "expected": "simple",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain the difference between SQL and NoSQL. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Write Python code to reverse a string. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how REST APIs work with an example. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare lists and tuples in Python. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how a neural network learns. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Describe the steps involved in data cleaning. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how FastAPI handles HTTP requests. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare supervised and unsupervised learning. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Show how to read a CSV file using pandas. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how embeddings work in RAG systems. Give a clear answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain the difference between SQL and NoSQL. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Write Python code to reverse a string. Include a practical example.",
+            "expected": "medium",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how REST APIs work with an example. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare lists and tuples in Python. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how a neural network learns. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Describe the steps involved in data cleaning. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how FastAPI handles HTTP requests. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare supervised and unsupervised learning. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Show how to read a CSV file using pandas. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how embeddings work in RAG systems. Include a practical example.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain the difference between SQL and NoSQL. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Write Python code to reverse a string. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how REST APIs work with an example. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare lists and tuples in Python. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how a neural network learns. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Describe the steps involved in data cleaning. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how FastAPI handles HTTP requests. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare supervised and unsupervised learning. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Show how to read a CSV file using pandas. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how embeddings work in RAG systems. Explain it step by step.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain the difference between SQL and NoSQL. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Write Python code to reverse a string. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how REST APIs work with an example. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare lists and tuples in Python. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how a neural network learns. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Describe the steps involved in data cleaning. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how FastAPI handles HTTP requests. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare supervised and unsupervised learning. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Show how to read a CSV file using pandas. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how embeddings work in RAG systems. Keep the response structured.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain the difference between SQL and NoSQL. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Write Python code to reverse a string. Include important considerations.",
+            "expected": "medium",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how REST APIs work with an example. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare lists and tuples in Python. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how a neural network learns. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Describe the steps involved in data cleaning. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how FastAPI handles HTTP requests. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare supervised and unsupervised learning. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Show how to read a CSV file using pandas. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how embeddings work in RAG systems. Include important considerations.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain the difference between SQL and NoSQL. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Write Python code to reverse a string. Use simple language.",
+            "expected": "medium",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how REST APIs work with an example. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare lists and tuples in Python. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how a neural network learns. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Describe the steps involved in data cleaning. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how FastAPI handles HTTP requests. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare supervised and unsupervised learning. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Show how to read a CSV file using pandas. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how embeddings work in RAG systems. Use simple language.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain the difference between SQL and NoSQL. Provide a concise but complete answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Write Python code to reverse a string. Provide a concise but complete answer.",
+            "expected": "medium",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how REST APIs work with an example. Provide a concise but complete answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare lists and tuples in Python. Provide a concise but complete answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how a neural network learns. Provide a concise but complete answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Describe the steps involved in data cleaning. Provide a concise but complete answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Explain how FastAPI handles HTTP requests. Provide a concise but complete answer.",
+            "expected": "medium",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Debug a race condition in a concurrent Python application. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare database sharding and replication for a high-traffic system. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a fault-tolerant microservices architecture. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Develop a deployment architecture for a scalable AI application. Give a clear answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include a practical example.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include a practical example.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Debug a race condition in a concurrent Python application. Include a practical example.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include a practical example.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a fault-tolerant microservices architecture. Include a practical example.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include a practical example.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include a practical example.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include a practical example.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include a practical example.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include a practical example.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Debug a race condition in a concurrent Python application. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare database sharding and replication for a high-traffic system. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a fault-tolerant microservices architecture. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Develop a deployment architecture for a scalable AI application. Explain it step by step.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Debug a race condition in a concurrent Python application. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare database sharding and replication for a high-traffic system. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a fault-tolerant microservices architecture. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Develop a deployment architecture for a scalable AI application. Keep the response structured.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include important considerations.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include important considerations.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Debug a race condition in a concurrent Python application. Include important considerations.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare database sharding and replication for a high-traffic system. Include important considerations.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a fault-tolerant microservices architecture. Include important considerations.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include important considerations.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Include important considerations.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include important considerations.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include important considerations.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Develop a deployment architecture for a scalable AI application. Include important considerations.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Use simple language.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Use simple language.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Debug a race condition in a concurrent Python application. Use simple language.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare database sharding and replication for a high-traffic system. Use simple language.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a fault-tolerant microservices architecture. Use simple language.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Use simple language.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Evaluate security risks in a multi-tenant API gateway. Use simple language.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design an LLM routing system balancing cost, latency and response quality. Use simple language.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Use simple language.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Develop a deployment architecture for a scalable AI application. Use simple language.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Provide a concise but complete answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Provide a concise but complete answer.",
+            "expected": "complex",
+            "predicted": "simple",
+            "selected_model": "mock-small-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Debug a race condition in a concurrent Python application. Provide a concise but complete answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Compare database sharding and replication for a high-traffic system. Provide a concise but complete answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Design a fault-tolerant microservices architecture. Provide a concise but complete answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        },
+        {
+            "prompt": "Optimize a machine learning pipeline for memory and inference latency. Provide a concise but complete answer.",
+            "expected": "complex",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
+            "quality_score": 100
+        }
+    ]
+}

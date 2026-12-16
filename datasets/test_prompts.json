@@ -1,0 +1,802 @@
+[
+    {
+        "prompt": "What is Python? Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define machine learning. Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an API? Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what SQL stands for. Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a database? Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define artificial intelligence. Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an LLM? Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is cloud computing? Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what an algorithm is. Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a Python function? Give a clear answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is Python? Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define machine learning. Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an API? Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what SQL stands for. Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a database? Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define artificial intelligence. Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an LLM? Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is cloud computing? Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what an algorithm is. Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a Python function? Include a practical example.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is Python? Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define machine learning. Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an API? Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what SQL stands for. Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a database? Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define artificial intelligence. Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an LLM? Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is cloud computing? Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what an algorithm is. Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a Python function? Explain it step by step.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is Python? Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define machine learning. Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an API? Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what SQL stands for. Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a database? Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define artificial intelligence. Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an LLM? Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is cloud computing? Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what an algorithm is. Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a Python function? Keep the response structured.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is Python? Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define machine learning. Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an API? Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what SQL stands for. Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a database? Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define artificial intelligence. Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an LLM? Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is cloud computing? Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what an algorithm is. Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a Python function? Include important considerations.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is Python? Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define machine learning. Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an API? Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what SQL stands for. Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a database? Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define artificial intelligence. Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an LLM? Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is cloud computing? Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what an algorithm is. Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a Python function? Use simple language.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is Python? Provide a concise but complete answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define machine learning. Provide a concise but complete answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an API? Provide a concise but complete answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain what SQL stands for. Provide a concise but complete answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is a database? Provide a concise but complete answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Define artificial intelligence. Provide a concise but complete answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "What is an LLM? Provide a concise but complete answer.",
+        "label": "simple"
+    },
+    {
+        "prompt": "Explain the difference between SQL and NoSQL. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Write Python code to reverse a string. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how REST APIs work with an example. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare lists and tuples in Python. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how a neural network learns. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Describe the steps involved in data cleaning. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how FastAPI handles HTTP requests. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare supervised and unsupervised learning. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Show how to read a CSV file using pandas. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how embeddings work in RAG systems. Give a clear answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain the difference between SQL and NoSQL. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Write Python code to reverse a string. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how REST APIs work with an example. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare lists and tuples in Python. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how a neural network learns. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Describe the steps involved in data cleaning. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how FastAPI handles HTTP requests. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare supervised and unsupervised learning. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Show how to read a CSV file using pandas. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how embeddings work in RAG systems. Include a practical example.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain the difference between SQL and NoSQL. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Write Python code to reverse a string. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how REST APIs work with an example. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare lists and tuples in Python. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how a neural network learns. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Describe the steps involved in data cleaning. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how FastAPI handles HTTP requests. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare supervised and unsupervised learning. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Show how to read a CSV file using pandas. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how embeddings work in RAG systems. Explain it step by step.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain the difference between SQL and NoSQL. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Write Python code to reverse a string. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how REST APIs work with an example. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare lists and tuples in Python. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how a neural network learns. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Describe the steps involved in data cleaning. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how FastAPI handles HTTP requests. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare supervised and unsupervised learning. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Show how to read a CSV file using pandas. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how embeddings work in RAG systems. Keep the response structured.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain the difference between SQL and NoSQL. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Write Python code to reverse a string. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how REST APIs work with an example. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare lists and tuples in Python. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how a neural network learns. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Describe the steps involved in data cleaning. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how FastAPI handles HTTP requests. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare supervised and unsupervised learning. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Show how to read a CSV file using pandas. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how embeddings work in RAG systems. Include important considerations.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain the difference between SQL and NoSQL. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Write Python code to reverse a string. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how REST APIs work with an example. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare lists and tuples in Python. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how a neural network learns. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Describe the steps involved in data cleaning. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how FastAPI handles HTTP requests. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare supervised and unsupervised learning. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Show how to read a CSV file using pandas. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how embeddings work in RAG systems. Use simple language.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain the difference between SQL and NoSQL. Provide a concise but complete answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Write Python code to reverse a string. Provide a concise but complete answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how REST APIs work with an example. Provide a concise but complete answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Compare lists and tuples in Python. Provide a concise but complete answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how a neural network learns. Provide a concise but complete answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Describe the steps involved in data cleaning. Provide a concise but complete answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Explain how FastAPI handles HTTP requests. Provide a concise but complete answer.",
+        "label": "medium"
+    },
+    {
+        "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Debug a race condition in a concurrent Python application. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Compare database sharding and replication for a high-traffic system. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a fault-tolerant microservices architecture. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Optimize a machine learning pipeline for memory and inference latency. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Evaluate security risks in a multi-tenant API gateway. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design an LLM routing system balancing cost, latency and response quality. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Develop a deployment architecture for a scalable AI application. Give a clear answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Debug a race condition in a concurrent Python application. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Compare database sharding and replication for a high-traffic system. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a fault-tolerant microservices architecture. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Evaluate security risks in a multi-tenant API gateway. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Develop a deployment architecture for a scalable AI application. Include a practical example.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Debug a race condition in a concurrent Python application. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Compare database sharding and replication for a high-traffic system. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a fault-tolerant microservices architecture. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Optimize a machine learning pipeline for memory and inference latency. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Evaluate security risks in a multi-tenant API gateway. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design an LLM routing system balancing cost, latency and response quality. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Develop a deployment architecture for a scalable AI application. Explain it step by step.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Debug a race condition in a concurrent Python application. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Compare database sharding and replication for a high-traffic system. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a fault-tolerant microservices architecture. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Optimize a machine learning pipeline for memory and inference latency. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Evaluate security risks in a multi-tenant API gateway. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design an LLM routing system balancing cost, latency and response quality. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Develop a deployment architecture for a scalable AI application. Keep the response structured.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Debug a race condition in a concurrent Python application. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Compare database sharding and replication for a high-traffic system. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a fault-tolerant microservices architecture. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Optimize a machine learning pipeline for memory and inference latency. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Evaluate security risks in a multi-tenant API gateway. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Develop a deployment architecture for a scalable AI application. Include important considerations.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Debug a race condition in a concurrent Python application. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Compare database sharding and replication for a high-traffic system. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a fault-tolerant microservices architecture. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Optimize a machine learning pipeline for memory and inference latency. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Evaluate security risks in a multi-tenant API gateway. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design an LLM routing system balancing cost, latency and response quality. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Develop a deployment architecture for a scalable AI application. Use simple language.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Analyze a distributed system architecture and identify performance bottlenecks. Provide a concise but complete answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Provide a concise but complete answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Debug a race condition in a concurrent Python application. Provide a concise but complete answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Compare database sharding and replication for a high-traffic system. Provide a concise but complete answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Design a fault-tolerant microservices architecture. Provide a concise but complete answer.",
+        "label": "complex"
+    },
+    {
+        "prompt": "Optimize a machine learning pipeline for memory and inference latency. Provide a concise but complete answer.",
+        "label": "complex"
+    }
+]
