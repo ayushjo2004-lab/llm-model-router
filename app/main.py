@@ -16,10 +16,11 @@ from app.database.database import (
 from app.analytics.cost_tracker import calculate_cost
 from app.analytics.metrics import get_analytics
 
+
 app = FastAPI(
     title="LLM Model Router & Cost Gateway",
-    description="An intelligent gateway for routing LLM requests.",
-    version="0.4.0"
+    description="An intelligent gateway for routing real LLM requests.",
+    version="0.5.0"
 )
 
 
@@ -64,21 +65,25 @@ def chat_completions(request: ChatCompletionRequest):
 
     prompt = user_messages[-1]
 
-    # 1. Classify prompt and select initial model.
+    # 1. Classify prompt and select the initial real model.
     routing = select_model(prompt)
 
     # 2. Generate response with automatic fallback.
-    result = generate_with_fallback(
-        prompt=prompt,
-        initial_model=routing["selected_model"]
-    )
+    try:
+        result = generate_with_fallback(
+            prompt=prompt,
+            initial_model=routing["selected_model"]
+        )
+    except Exception as error:
+        raise HTTPException(
+            status_code=502,
+            detail=f"All model attempts failed: {str(error)}"
+        )
 
-    answer = result["response"]
-
-    # 3. Generate one unique request ID.
+    # 3. Generate unique request ID.
     request_id = f"chatcmpl-{uuid4().hex}"
 
-    # 4. Calculate estimated request cost.
+    # 4. Calculate cost only when verified pricing exists.
     estimated_cost = calculate_cost(
         model=result["model"],
         prompt_tokens=result["prompt_tokens"],
@@ -101,7 +106,7 @@ def chat_completions(request: ChatCompletionRequest):
         "quality_score": result["quality"]["quality_score"]
     })
 
-    # 6. Return API response.
+    # 6. Return OpenAI-style response.
     return {
         "id": request_id,
         "object": "chat.completion",
@@ -112,9 +117,9 @@ def chat_completions(request: ChatCompletionRequest):
                 "index": 0,
                 "message": {
                     "role": "assistant",
-                    "content": answer
+                    "content": result["response"]
                 },
-                "finish_reason": "stop"
+                "finish_reason": result.get("finish_reason") or "stop"
             }
         ],
         "usage": {
@@ -133,12 +138,12 @@ def chat_completions(request: ChatCompletionRequest):
         "attempts": result["attempts"],
         "cost": {
             "estimated_cost": estimated_cost,
-            "currency": "USD"
+            "currency": "USD",
+            "pricing_available": estimated_cost is not None
         }
     }
 
 
-# 7. Retrieve saved request history.
 @app.get("/analytics/requests")
 def request_history():
     requests = get_all_requests()
@@ -147,6 +152,8 @@ def request_history():
         "total_requests": len(requests),
         "requests": requests
     }
+
+
 @app.get("/analytics/summary")
 def analytics_summary():
     return get_analytics()
