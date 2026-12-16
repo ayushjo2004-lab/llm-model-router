@@ -25,8 +25,5 @@ services:
     envVars:
       - key: PYTHON_VERSION
         value: 3.13.4
-      - key: API_BASE_HOST
-        fromService:
-          type: web
-          name: llm-model-router-api
-          envVarKey: RENDER_EXTERNAL_HOSTNAME
+      - key: API_BASE_URL
+        value: https://llm-model-router-api.onrender.com
