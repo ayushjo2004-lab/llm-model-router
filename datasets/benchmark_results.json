@@ -1,17 +1,15 @@
 {
     "total_prompts": 200,
-    "correct_predictions": 174,
-    "classification_accuracy": 87.0,
+    "correct_predictions": 200,
+    "classification_accuracy": 100.0,
     "average_quality": 100.0,
-    "intelligent_routing_cost": 0.01058725,
-    "large_model_only_cost": 0.0244905,
-    "estimated_savings_percentage": 56.77,
+    "intelligent_routing_cost": 0.013627,
+    "large_model_only_cost": 0.0251145,
+    "estimated_savings_percentage": 45.74,
     "classification_breakdown": {
         "simple_to_simple": 67,
-        "medium_to_medium": 60,
-        "medium_to_simple": 7,
-        "complex_to_complex": 47,
-        "complex_to_simple": 19
+        "medium_to_medium": 67,
+        "complex_to_complex": 66
     },
     "results": [
         {
@@ -493,8 +491,8 @@
         {
             "prompt": "Write Python code to reverse a string. Give a clear answer.",
             "expected": "medium",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
             "quality_score": 100
         },
         {
@@ -563,8 +561,8 @@
         {
             "prompt": "Write Python code to reverse a string. Include a practical example.",
             "expected": "medium",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
             "quality_score": 100
         },
         {
@@ -633,8 +631,8 @@
         {
             "prompt": "Write Python code to reverse a string. Explain it step by step.",
             "expected": "medium",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
             "quality_score": 100
         },
         {
@@ -703,8 +701,8 @@
         {
             "prompt": "Write Python code to reverse a string. Keep the response structured.",
             "expected": "medium",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
             "quality_score": 100
         },
         {
@@ -773,8 +771,8 @@
         {
             "prompt": "Write Python code to reverse a string. Include important considerations.",
             "expected": "medium",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
             "quality_score": 100
         },
         {
@@ -843,8 +841,8 @@
         {
             "prompt": "Write Python code to reverse a string. Use simple language.",
             "expected": "medium",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
             "quality_score": 100
         },
         {
@@ -913,8 +911,8 @@
         {
             "prompt": "Write Python code to reverse a string. Provide a concise but complete answer.",
             "expected": "medium",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "medium",
+            "selected_model": "mock-medium-v1",
             "quality_score": 100
         },
         {
@@ -962,8 +960,8 @@
         {
             "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Give a clear answer.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1004,15 +1002,15 @@
         {
             "prompt": "Design an LLM routing system balancing cost, latency and response quality. Give a clear answer.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
             "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Give a clear answer.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1032,8 +1030,8 @@
         {
             "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include a practical example.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1074,15 +1072,15 @@
         {
             "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include a practical example.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
             "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include a practical example.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1102,8 +1100,8 @@
         {
             "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Explain it step by step.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1144,15 +1142,15 @@
         {
             "prompt": "Design an LLM routing system balancing cost, latency and response quality. Explain it step by step.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
             "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Explain it step by step.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1172,8 +1170,8 @@
         {
             "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Keep the response structured.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1214,15 +1212,15 @@
         {
             "prompt": "Design an LLM routing system balancing cost, latency and response quality. Keep the response structured.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
             "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Keep the response structured.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1242,8 +1240,8 @@
         {
             "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Include important considerations.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1284,15 +1282,15 @@
         {
             "prompt": "Design an LLM routing system balancing cost, latency and response quality. Include important considerations.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
             "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Include important considerations.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1312,8 +1310,8 @@
         {
             "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Use simple language.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1354,15 +1352,15 @@
         {
             "prompt": "Design an LLM routing system balancing cost, latency and response quality. Use simple language.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
             "prompt": "Analyze a data pipeline failure and propose a recovery strategy. Use simple language.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {
@@ -1382,8 +1380,8 @@
         {
             "prompt": "Design a scalable RAG pipeline with caching and fallback mechanisms. Provide a concise but complete answer.",
             "expected": "complex",
-            "predicted": "simple",
-            "selected_model": "mock-small-v1",
+            "predicted": "complex",
+            "selected_model": "mock-large-v1",
             "quality_score": 100
         },
         {

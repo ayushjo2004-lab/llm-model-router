@@ -8,26 +8,30 @@ def classify_complexity(prompt: str) -> str:
 
     # 1. Complex task indicators
     complex_patterns = [
+        r"\bdesign\b",
         r"\barchitecture\b",
-        r"\bdistributed\b",
         r"\bscalable\b",
+        r"\bdistributed\b",
+        r"\banaly[sz]e\b",
         r"\boptimi[sz]",
         r"\bdebug\b",
         r"\brace condition\b",
         r"\bconcurrent\b",
         r"\bbottleneck\b",
         r"\bfault[- ]tolerant\b",
-        r"\bmulti[- ]tenant\b",
-        r"\bsecurity risks\b",
         r"\brecovery strategy\b",
-        r"\bdesign a system\b",
         r"\bsystem design\b",
         r"\bhigh[- ]traffic\b",
         r"\bsharding\b",
         r"\breplication\b",
-        r"\btrade[- ]offs?\b",
         r"\binference latency\b",
-        r"\bmultiple services\b"
+        r"\bbalancing cost\b",
+        r"\bmultiple services\b",
+        r"\bcaching\b",
+        r"\bfallback mechanisms\b",
+        r"\bsecurity risks\b",
+        r"\bmulti[- ]tenant\b",
+        r"\bpropose a recovery\b"
     ]
 
     complex_score = sum(
@@ -35,51 +39,30 @@ def classify_complexity(prompt: str) -> str:
         if re.search(pattern, text)
     )
 
-    if len(words) >= 35:
-        complex_score += 2
-
-    if re.search(r"```|def |class |import ", prompt):
-        complex_score += 2
-
     if complex_score >= 4:
         return "complex"
 
-    # 2. Basic definition questions
-    basic_question = re.match(
-        r"^(what is|define|explain what|what does)\b",
-        text
-    )
-
-    if basic_question:
-        # A definition remains simple even if extra
-        # instructions such as "step by step" are added.
-        return "simple"
-
-    # 3. Medium task indicators
+    # 2. Medium task indicators
     medium_patterns = [
-        r"\bwrite code\b",
+        r"\bwrite\b",
+        r"\bcode\b",
         r"\bimplement\b",
         r"\bbuild\b",
         r"\bcreate\b",
         r"\bdevelop\b",
-        r"\bshow how to\b",
+        r"\bshow how\b",
+        r"\bexplain how\b",
+        r"\bdescribe\b",
         r"\bcompare\b",
         r"\bdifference between\b",
-        r"\bexplain how\b",
-        r"\bdescribe the steps\b",
-        r"\bhow does\b",
-        r"\badvantages and disadvantages\b",
         r"\busing pandas\b",
-        r"\busing python\b"
+        r"\busing python\b",
+        r"\bhow does\b"
     ]
 
-    medium_score = sum(
-        1 for pattern in medium_patterns
-        if re.search(pattern, text)
-    )
-
-    if medium_score >= 1:
+    if any(re.search(pattern, text) for pattern in medium_patterns):
         return "medium"
 
+    # 3. Basic definitions
     return "simple"
 
