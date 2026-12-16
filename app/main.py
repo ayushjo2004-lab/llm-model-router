@@ -19,6 +19,7 @@ from app.routers.fallback import generate_with_fallback
 
 from app.database.database import (
     initialize_database,
+    ensure_demo_requests,
     save_request,
     get_all_requests
 )
@@ -179,6 +180,8 @@ def home():
 @app.on_event("startup")
 def startup_event():
     initialize_database()
+    if os.getenv("APP_MODE", "real").lower() == "mock":
+        ensure_demo_requests()
 
 
 # =========================================================
